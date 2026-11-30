@@ -51,20 +51,20 @@ Cobertura de inventario de capítulos, no cobertura de implementación. Estado p
 | 1 | Visión y modelo empresarial | CORE | Pendiente de detalle | Auditoría | Prueba específica del requisito pendiente |
 | 2 | Principios y arquitectura | CORE | Pendiente de detalle | Auditoría | Prueba específica del requisito pendiente |
 | 3 | Roles y paneles | IDENTITY/WORK | Pendiente de detalle | CORE | Prueba específica del requisito pendiente |
-| 4 | Comercio y checkout | COMMERCE | Pendiente de detalle | CORE | Prueba específica del requisito pendiente |
+| 4 | Comercio y checkout | COMMERCE | Parcial — §§10,23,45 | E01/E02/E03; G0 | FIN-X01/02; §10.4; upsell y landing pendientes de trazado |
 | 5 | Ads Engine y Meta Connect | ACQUISITION | Pendiente de detalle | CORE | Prueba específica del requisito pendiente |
-| 6 | Mini tiendas, afiliados y atribución | MARKET | Pendiente de detalle | CORE | Prueba específica del requisito pendiente |
+| 6 | Mini tiendas, afiliados y atribución | MARKET | Parcial — §§11,20,45 | E01/E03/E04/E13 | FIN-X03; conflicto y snapshot; §20 |
 | 7 | KELO Chat y agentes IA | CRM/COMM | Pendiente de detalle | CORE | Prueba específica del requisito pendiente |
 | 8 | CRM y cualificación | CRM/COMM | Pendiente de detalle | CORE | Prueba específica del requisito pendiente |
 | 9 | Closers Network | MARKET | Pendiente de detalle | CORE | Prueba específica del requisito pendiente |
 | 10 | Opportunity Exchange | MARKET | Pendiente de detalle | CORE | Prueba específica del requisito pendiente |
 | 11 | Recovery Engine | MARKET | Pendiente de detalle | CORE | Prueba específica del requisito pendiente |
 | 12 | Seller DNA, Match y Event Engine | QUALITY | Pendiente de detalle | CORE | Prueba específica del requisito pendiente |
-| 13 | Compensation Engine 2.0 | FINANCE | Pendiente de detalle | CORE | Prueba específica del requisito pendiente |
+| 13 | Compensation Engine 2.0 | FINANCE | Parcial — §§11,39,45 | E03/E04; política contractual | FIN-X04/05; §11.6; aprobación legal pendiente |
 | 14 | Commercial Missions y Earnings Engine | ACADEMY | Pendiente de detalle | CORE | Prueba específica del requisito pendiente |
 | 15 | Academy y formación | ACADEMY | Pendiente de detalle | CORE | Prueba específica del requisito pendiente |
 | 16 | Private Club y fidelización | COMMUNITY | Pendiente de detalle | CORE | Prueba específica del requisito pendiente |
-| 17 | Finance y CEO Command Center | FINANCE | Pendiente de detalle | CORE | Prueba específica del requisito pendiente |
+| 17 | Finance y CEO Command Center | FINANCE | Parcial — §§11,21,45 | E03/E04/E14 | FIN-X06/07; §21; conciliación y N/A |
 | 18 | Operations | OPS/GROWTH | Pendiente de detalle | CORE | Prueba específica del requisito pendiente |
 | 19 | Growth Engine | OPS/GROWTH | Pendiente de detalle | CORE | Prueba específica del requisito pendiente |
 | 20 | Autopilot y herramientas internas | OPS/GROWTH | Pendiente de detalle | CORE | Prueba específica del requisito pendiente |
@@ -89,7 +89,7 @@ Cobertura de inventario de capítulos, no cobertura de implementación. Estado p
 | 39 | Registro de mejora continua | LOG | Referencia histórica | — | Conservar precedencia |
 | 40 | KELO Community & Social Engine | COMMUNITY | Pendiente de detalle | CORE | Prueba específica del requisito pendiente |
 | 41 | KELO Legacy, Seller Identity y Digital Tokens | COMMUNITY | Pendiente de detalle | CORE | Prueba específica del requisito pendiente |
-| 42 | KELO Scale & Economic Governance — fórmula maestra | FINANCE | Pendiente de detalle | CORE | Prueba específica del requisito pendiente |
+| 42 | KELO Scale & Economic Governance — fórmula maestra | FINANCE | Parcial — §§21,40,45 | E04/E08/E14 | FIN-X08/09; presupuesto y costo único |
 | 43 | KELO Infinity — capacidad, arquitectura y límites | SECURITY/SCALE | Pendiente de detalle | CORE | Prueba específica del requisito pendiente |
 | 44 | Registro de continuidad | LOG | Referencia histórica | — | Conservar precedencia |
 | 45 | Seller Zero — prioridad de producto y validación diaria | IDENTITY/WORK/SZ | Especificado §42; implementación pendiente | CORE/E01/E02/E04/E17 | Jornada completa, baseline reproducible y aprobación explícita |
@@ -1416,3 +1416,30 @@ Fuentes oficiales verificadas 2026-11-30: PostgreSQL 19 https://www.postgresql.o
 | 53,73,74,89 intervención adaptativa | E07/E08 | ampliado diseño | Firewall, Practice | ayuda gratuita, evidencia y revisión |
 | Commercial DNA 2.0 #1 actividad rentable | E07/E08 | ampliado diseño | ledger, costos, cohortes | ventanas maduras, unknown explícito |
 Registro 2026-11-30 E23-C: ampliar activación sin duplicar §14 ni E08; actualizar matriz §14.8. Pendientes G0, umbrales, política laboral/territorial, costos completos y piloto. Próxima ronda: reconciliar matriz general con controles funcionales restantes y priorizar brechas de pagos/atribución/ledger antes de módulos avanzados. No declarar cobertura global ni implementación.
+
+
+## 45. E24-A — Trazabilidad financiera y contrato de cierre transversal
+### 45.1 Alcance y evidencia
+2026-11-30: maestro main blob 06b7c66d5fb19fefd07cf3e816996ddabb7470cb; Blueprint base ca0500a38042d5554e8a518d0bd94d6df92753ba; historial reciente de 10 commits consultado (último a222e0b). La auditoría anterior §21 reporta repositorio documental; no se ha revalidado árbol completo en esta ronda ni se afirma stack instalado. Contrastar capítulos 4,6,13,17,42 con §§10,11,20,21,23,39,40. La matriz §7 mantenía cinco filas genéricas a pesar de contratos existentes. Se sustituyen por cobertura parcial verificable, no por implementación. No duplicar modelos ni endpoints de E03/E04/E14.
+### 45.2 ADR-024: cierre financiero reproducible entre módulos
+Propuesta: una proyección de control sobre el journal existente y recibos E03, con corte consistente por organización, moneda y período. No segundo ledger. SQL transaccional y agregados por clave tienen costo incremental bajo y madurez alta; BI externo añade licencia y exposición de datos; CDC/warehouse añade latencia y reconciliación; diferir ambos hasta medir carga. Usar PostgreSQL si G0 confirma; no requerir funciones nuevas de versión 19. Lectura Repeatable Read para una extracción coherente, sin afirmar que impide anomalías de escritura; para cierre concurrente usar lock de fila de período y revalidación de watermark, o Serializable con reintento completo acotado. No llamadas de red dentro de transacciones.
+Proponer en modules/finance/close-checks y tests/finance/cross-module: reutilizar finance_snapshot, reconciliation_item, journal y finance_fact de §21. Añadir únicamente metadatos close_check(snapshot_id,check_key,check_version,status,expected_minor,observed_minor,evidence_ref,checked_at), UNIQUE(snapshot_id,check_key,check_version), FK tenant-safe; status pass/fail/unknown/not_applicable, importes nullable si no monetario. Índice snapshot_id/status. No persistir datos de tarjeta ni PII. Evidencia por referencia restringida. Watermark debe representar lote de ingestión cerrado o snapshot consistente, no MAX de secuencia asignada antes de commit. Eventos tardíos generan nueva revisión, nunca mutación de cierre anterior.
+### 45.3 Contrato operativo
+GET /admin/finance/snapshots/{id}/checks (ruta interna propuesta): devuelve check_key, status, diferencia, moneda, cobertura, policy_version, evidence_ref autorizada. POST /admin/finance/snapshots/{id}/review {expected_revision,reason} requiere finance.approve, actor distinto del preparador; 409 revisión obsoleta, 422 controles críticos fail/unknown; no crea asiento ni paga. UI §21 agrega panel de diferencias, enlace a evidencia y estado provisional; no permite editar saldo. Eventos internos finance.close_checks_completed y finance.close_reviewed con snapshot_id/revision, outbox atómico; dedupe por revisión y tipo. Worker reintenta fallos transitorios, conserva unknown ante falta de evidencia, alerta por antigüedad. Cierre no bloquea recepción de pagos ni cumplimiento de obligaciones legales.
+Pseudocódigo ilustrativo: capturar snapshot consistente; agregar recibos/refunds por obligación, postings por journal, earnings por fuente, costos por componente; comparar claves canónicas sin joins multiplicativos; guardar controles y cobertura; al aprobar, bloquear período, verificar revisión y ausencia de cambios materiales, publicar evento. Si hay cambio, nueva revisión. No usar diferencia como asiento automático.
+### 45.4 Matriz de aceptación transversal (todos los tests planificados)
+| ID | Capítulo / dependencia | Fixture y resultado verificable |
+|---|---|---|
+| FIN-X01 | 4 / E03 | Pedido 10000 centavos, depósito 3000, saldo 7000: antes de entrega y saldo no marcar venta completada; replay de dos eventos del mismo cobro conserva un recibo; entrega y pago independientes. |
+| FIN-X02 | 4 / E03/E04 | Refund 2000 y disputa sobre mismo cobro: registrar efectos reales separados, impedir doble devolución y doble pérdida; si estado externo desconocido, cierre provisional. |
+| FIN-X03 | 6 / E04/E13 | Tienda A, closer B, recuperador C; cambiar cookie o regla después de aceptación no modifica snapshot; conflicto explícito pasa a revisión; sin consentimiento no restaurar tracking anónimo. |
+| FIN-X04 | 13 / E04 | Base 70000, tramos 20% primeros 50000 y 25% resto: 15000 centavos; dos workers mismo efecto producen un earning y journal balanceado. |
+| FIN-X05 | 13 / E04 | Dos lotes compiten por saldo 15000: suma reservada no supera 15000; transferencia unknown no se reenvía; refund posterior a pago crea ajuste, no borra pago ni debita banco. |
+| FIN-X06 | 17 / E14 | Cobro 10000, fee 300, depósito bancario 9700: clearing conciliado a cero, depósito no es ingreso adicional; antes de reconocimiento ingreso cero bajo política de anticipos. |
+| FIN-X07 | 17 / E14 | Evento tardío durante cierre genera revisión; exportación anterior conserva checksum; costo faltante produce N/A, no cero; tenant ajeno denegado. |
+| FIN-X08 | 42 / E14 | 100 oportunidades, 10 ventas, margen previo adquisición 8000 centavos, costo por oportunidad 200: contribución 60000; fórmula por venta equivalente M=6000; no descontar adquisición dos veces. |
+| FIN-X09 | 42 / E08/E14 | Presupuesto 10000, dos reservas concurrentes de 6000: solo una aprobada; uso desconocido mantiene reserva; operación de pago esencial no se corta. |
+### 45.5 Construcción, pruebas y límites
+Orden: G0 confirmar stack y versiones; mapear fuentes y políticas contables; implementar checks puros con fixtures; integrar snapshot consistente; probar concurrencia/replay; añadir panel y revisión; ejecutar E2E sandbox y carga antes de habilitar. Pruebas unitarias FIN-X04/08, integración FIN-X01/02/03/05/06/07/09, E2E checkout→entrega→devengo→liquidación→cierre; carga propuesta 100000 hechos y 20 cierres concurrentes por tenants, medir p95, memoria, lag, cero duplicados y diferencias inexplicadas; no SLA probado. Migración futura aditiva de metadatos, flag finance_close_checks inicialmente apagado; rollback deshabilita panel/worker sin borrar journals, snapshots ni obligaciones. Configuración sin secretos: política de período, moneda, versión de checks, límites de lote y reintentos; credenciales solo en gestor de secretos del entorno. Coste ilustrativo 100 organizaciones × 12 cierres × 9 checks × 1 KB = 10.8 MB/año antes de índices y backups; sin proveedor nuevo, costo real de esta ronda cero. Pendientes: política contable y laboral, precedencia de atribución, landing/upsell/bundles y mini tienda por nivel requieren trazado fino; no declarar capítulos completos.
+Fuentes oficiales consultadas 2026-11-30: https://docs.stripe.com/webhooks (firma sobre cuerpo original, procesamiento asíncrono, formatos thin/snapshot; versión API/SDK real pendiente, no adoptar ejemplo preview automáticamente); https://www.postgresql.org/docs/19/transaction-iso.html (documentación 19 consultada mediante /current, aislamiento y reintentos; versión instalada desconocida).
+Registro 2026-11-30 E24-A: actualizar cinco filas §7 y añadir nueve pruebas transversales con cierre reproducible. No se ejecutaron pruebas, migraciones ni despliegues. Próxima prioridad: trazado fino cap.4/6 y controles CHECK/SHOP/LEDGER del maestro, cubrir solo brechas no resueltas.
